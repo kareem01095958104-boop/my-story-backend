@@ -1,0 +1,6 @@
+
+> commers@1.0.0 start
+> ts-node --transpile-only backend/server.ts
+
+Server is running on http://localhost:3001
+Connected to MongoDB
